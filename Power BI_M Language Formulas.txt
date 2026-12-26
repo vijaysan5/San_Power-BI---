@@ -1,0 +1,4 @@
+M language Formulas >><<
+
+1.  = {1..23}
+2.  = [Name="DHIYA", Age=23]
